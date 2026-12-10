@@ -2,7 +2,7 @@
 
 A small, real test framework in **Playwright + pytest**, written the way Praecova sets one up for a client. It tests [Toolshop](https://practicesoftwaretesting.com), a public practice shop by Roy de Kleijn.
 
-The same framework in TypeScript: [praecova-demo-ts](../praecova-demo-ts). See [Same thing in Python and TypeScript](#same-thing-in-python-and-typescript).
+The same framework in TypeScript: [praecova-demo-ts](https://github.com/Ira-wte/praecova-demo-ts). See [Same thing in Python and TypeScript](#same-thing-in-python-and-typescript).
 
 11 tests, about 5 seconds locally. Small on purpose: this is the skeleton a team grows, not a coverage number.
 
@@ -46,7 +46,7 @@ tests/ui/            critical user flows in the browser
 
 ## Same thing in Python and TypeScript
 
-The same 11 tests, with the same names, live in two versions: [Python + pytest](../praecova-demo) and [TypeScript + Playwright Test](../praecova-demo-ts). Pick the stack your team already writes; the practices do not change.
+The same 11 tests, with the same names, live in two versions: [Python + pytest](https://github.com/Ira-wte/praecova-demo) and [TypeScript + Playwright Test](https://github.com/Ira-wte/praecova-demo-ts). Pick the stack your team already writes; the practices do not change.
 
 | Practice | Python + pytest (`praecova-demo`) | TypeScript (`praecova-demo-ts`) |
 |---|---|---|
